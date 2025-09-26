@@ -1,0 +1,3 @@
+[workspace]
+members = ["houndos", "uefi"]
+resolver = "3"
